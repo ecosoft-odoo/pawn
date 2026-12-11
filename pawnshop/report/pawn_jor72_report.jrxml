@@ -303,7 +303,7 @@ where a.journal_id = $P{journal_id}
 				<textElement verticalAlignment="Bottom" lineSpacing="Single" markup="none">
 					<font fontName="Monospaced" size="12" isBold="false" pdfFontName="Garuda.ttf" pdfEncoding="Identity-H" isPdfEmbedded="false"/>
 				</textElement>
-				<text><![CDATA[ข้าพเจ้า   นางมณฑา  พานิชวงศ์                              ผู้รับจำนำขอยื่นบัญชีงบเดือนตามความในมาตรา 27 แห่งพระราชบัญญัติโรงรับจำนำ 2505]]></text>
+				<text><![CDATA[ข้าพเจ้า   นางสุรีย์พร  จีวาภัสร์                              ผู้รับจำนำขอยื่นบัญชีงบเดือนตามความในมาตรา 27 แห่งพระราชบัญญัติโรงรับจำนำ 2505]]></text>
 			</staticText>
 			<staticText>
 				<reportElement x="0" y="88" width="957" height="16"/>
